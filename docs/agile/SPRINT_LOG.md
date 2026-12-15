@@ -8,3 +8,5 @@
 - First module of the discipline: `mv-short-circuit` (MV-MC-01) with the invented example `radial-feeder`.
 - Kappa extracted from the scanned AEA 90909-1 (page images, no text layer); AEA 90909-0 is missing from the library (CHG-001).
 
+## 2026-12-15
+- Owner decision: AEA 90909-0 is the base standard of CHG-001; waiting for the document in the library.
