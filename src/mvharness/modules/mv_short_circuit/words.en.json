@@ -1,0 +1,9 @@
+{
+ "branches_header": "| From | To | Kind | Length (km) | Circuits | R (Ω) | X (Ω) |",
+ "levels_header": "| Bus | R (Ω) | X (Ω) | R/X | I''k max (kA) | κ | ip (kA) | I''k min (kA) | I''k2 min (kA) |",
+ "matters": {
+  "pending": "The voltage factors c are declared by the project, because Table 1 of AEA 90909-0 is not in the library; kappa comes from AEA 90909-1. Both stay pending review by a professional.",
+  "r_x": "At bus {bus} the R/X ratio is {r_x}: above {limit} the approximation of kappa no longer has the bounded error the standard states.",
+  "minimum": "The least current is worked out with the resistances the project declares, not corrected for the conductor temperature at the end of the fault."
+ }
+}

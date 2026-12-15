@@ -1,0 +1,103 @@
+{
+ "title": "Inputs of mv-short-circuit",
+ "type": "object",
+ "properties": {
+  "branches": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "from": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "length_km": {
+      "type": "number"
+     },
+     "parallel": {
+      "type": "number"
+     },
+     "r_ohm_per_km": {
+      "type": "number"
+     },
+     "to": {
+      "type": "string"
+     },
+     "x_ohm_per_km": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "from",
+     "kind",
+     "length_km",
+     "parallel",
+     "r_ohm_per_km",
+     "to",
+     "x_ohm_per_km"
+    ]
+   }
+  },
+  "nominal_voltage_kv": {
+   "type": "number"
+  },
+  "standard": {
+   "type": "string"
+  },
+  "supply": {
+   "type": "object",
+   "properties": {
+    "bus": {
+     "type": "string"
+    },
+    "initial_current_max_ka": {
+     "type": "number"
+    },
+    "initial_current_min_ka": {
+     "type": "number"
+    },
+    "r_x": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "bus",
+    "initial_current_max_ka",
+    "initial_current_min_ka",
+    "r_x"
+   ],
+   "additionalProperties": false
+  },
+  "voltage_factor": {
+   "type": "object",
+   "properties": {
+    "c_max": {
+     "type": "number"
+    },
+    "c_min": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "c_max",
+    "c_min",
+    "source"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "branches",
+  "nominal_voltage_kv",
+  "standard",
+  "supply",
+  "voltage_factor"
+ ],
+ "additionalProperties": false
+}

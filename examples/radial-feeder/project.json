@@ -1,0 +1,11 @@
+{
+ "id": "example-radial-feeder",
+ "discipline": "medium-voltage",
+ "system_type": "industrial",
+ "modules": [
+  "mv-short-circuit"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

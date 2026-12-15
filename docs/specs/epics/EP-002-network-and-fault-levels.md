@@ -1,5 +1,5 @@
 # EP-002 Network and fault levels
-Harness: `291-mv-module` · Priority: 1 · Status: open
+Harness: `291-mv-module` · Priority: 1 · Status: in progress
 
 ## Goal
 Know the fault level at every point of the MV network.
@@ -15,7 +15,7 @@ What belongs to another harness: it is reached only through the communication co
 ## Stories
 - [ ] Research of the discipline and choice of norms.
 - [ ] `network-model` module.
-- [ ] `mv-short-circuit` module.
+- [x] `mv-short-circuit` module: radial network, faults far from generators (CHG-001 keeps what is open).
 
 ## Source in EPC-291
 none: written for this harness. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

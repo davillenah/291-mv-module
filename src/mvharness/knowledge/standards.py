@@ -7,9 +7,11 @@ from pathlib import Path
 from mvharness.core.errors import KnowledgeError
 from mvharness.core.storage import read_json
 
+ROOT = Path(__file__).resolve().parents[3] / "knowledge" / "standards"
+
 
 class Standards:
-    def __init__(self, root):
+    def __init__(self, root=ROOT):
         self.root = Path(root)
 
     def names(self):

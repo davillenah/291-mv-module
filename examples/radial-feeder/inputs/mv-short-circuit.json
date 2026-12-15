@@ -1,0 +1,20 @@
+{
+ "standard": "aea-90909-1",
+ "nominal_voltage_kv": 13.2,
+ "voltage_factor": {
+  "c_max": 1.1,
+  "c_min": 1.0,
+  "source": "declared by the project, pending review against Table 1 of AEA 90909-0"
+ },
+ "supply": {
+  "bus": "PCC",
+  "initial_current_max_ka": 10,
+  "initial_current_min_ka": 6,
+  "r_x": 0.1
+ },
+ "branches": [
+  {"from": "PCC", "to": "SE-1", "kind": "cable", "length_km": 1.5, "parallel": 1, "r_ohm_per_km": 0.206, "x_ohm_per_km": 0.12},
+  {"from": "SE-1", "to": "SE-2", "kind": "cable", "length_km": 0.8, "parallel": 1, "r_ohm_per_km": 0.206, "x_ohm_per_km": 0.12},
+  {"from": "PCC", "to": "SE-3", "kind": "overhead", "length_km": 4.0, "parallel": 1, "r_ohm_per_km": 0.29, "x_ohm_per_km": 0.38}
+ ]
+}

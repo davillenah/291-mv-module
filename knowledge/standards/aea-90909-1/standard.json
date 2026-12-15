@@ -1,0 +1,12 @@
+{
+ "id": "aea-90909-1",
+ "title": "AEA 90909-1, short-circuit currents in three-phase a.c. systems, part 1: factors for the calculation after AEA 90909-0 (technical report)",
+ "issuer": "AEA",
+ "jurisdiction": "AR",
+ "edition": "2005",
+ "source_file": "library/standards/AEA-90909-1.pdf",
+ "sha256": null,
+ "pages": 96,
+ "note": "Extracted data only, in English, each table with its file and page. The private copy is a scan without a text layer: read 2026-12-15 from the page images. The calculation method itself and the voltage factor table (Table 1) are in AEA 90909-0, which is not in the library.",
+ "pending": ["voltage factor c (Table 1 of AEA 90909-0): the project declares c max and c min until AEA 90909-0 is in the library"]
+}

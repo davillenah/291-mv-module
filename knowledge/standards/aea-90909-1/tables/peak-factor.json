@@ -1,0 +1,36 @@
+{
+ "id": "peak-factor",
+ "title": "Factor kappa for the peak short-circuit current of a single-fed fault far from generators, numerical approximation of AEA 90909-0",
+ "source": {
+  "file": "library/standards/AEA-90909-1.pdf",
+  "pages": [
+   54,
+   56,
+   57
+  ],
+  "clause": "2.4.1, equations [67] and [68]; 2.4.2, equation [70] and Figure 24"
+ },
+ "read_from": "page images of the scanned standard, PDF pages 54, 56 and 57 (printed pages 48, 50 and 51)",
+ "status": "pending review",
+ "keywords": [
+  "kappa",
+  "peak current",
+  "ip",
+  "short circuit",
+  "r/x",
+  "aea 90909"
+ ],
+ "rules": {
+  "peak_current": "ip = kappa * sqrt(2) * Ik'' (equation [67], equation [54] of AEA 90909-0)",
+  "kappa": "kappa = 1.02 + 0.98 * exp(-3 R/X) (equation [68]), for 50 and 60 Hz systems, single-fed fault far from generators",
+  "initial_current": "Ik'' = c Un / (sqrt(3) |Zk|), with Zk = R + jX the short-circuit impedance at the fault (AEA 90909-0, equation [29], quoted at equation [70])",
+  "accuracy": "the drop of kappa of equation [68] against the exact value is below about 0.6 % while 0 <= R/X <= 1.2 (Figure 24)",
+  "not_covered": "faults near generators or motors need the fictitious ratios RGf/X''d and RM/XM (AEA 90909-0, 3.6.1 and 3.8.1); meshed networks use the methods a), b) or c) of AEA 90909-0, 4.3.1.2"
+ },
+ "kappa_coefficients": {
+  "constant": 1.02,
+  "factor": 0.98,
+  "exponent": 3.0
+ },
+ "accurate_up_to_r_x": 1.2
+}

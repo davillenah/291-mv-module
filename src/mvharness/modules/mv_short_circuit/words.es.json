@@ -1,0 +1,9 @@
+{
+ "branches_header": "| Desde | Hasta | Tipo | Longitud (km) | Ternas | R (Ω) | X (Ω) |",
+ "levels_header": "| Barra | R (Ω) | X (Ω) | R/X | I''k máx (kA) | κ | ip (kA) | I''k mín (kA) | I''k2 mín (kA) |",
+ "matters": {
+  "pending": "Los factores de tensión c los declara el proyecto, porque la tabla 1 de la AEA 90909-0 no está en la biblioteca; κ sale de la AEA 90909-1. Ambos quedan pendientes de revisión por un profesional.",
+  "r_x": "En la barra {bus} la relación R/X es {r_x}: por encima de {limit} la aproximación de κ deja de tener el error acotado que indica la norma.",
+  "minimum": "La corriente mínima se calcula con las resistencias que declara el proyecto, sin corregirlas por la temperatura del conductor al final de la falla."
+ }
+}

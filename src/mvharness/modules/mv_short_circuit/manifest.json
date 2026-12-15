@@ -1,0 +1,15 @@
+{
+  "id": "mv-short-circuit",
+  "version": "1.0.0",
+  "title": "Short-circuit currents of the MV network (MV-MC-01)",
+  "question": "Which largest and least short-circuit currents, and which peak current, does each bus of the radial medium-voltage network see?",
+  "covers": "radial three-phase medium-voltage networks fed from one supply point, faults far from generators and motors",
+  "entry_point": "mvharness.modules.mv_short_circuit.module:MvShortCircuitModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Red_y_Cortocircuito", "MV-MC-01_Corrientes_de_Cortocircuito"],
+    "en": ["01_Network_and_Short_Circuit", "MV-MC-01_Short_Circuit_Currents"]
+  },
+  "requires": [],
+  "publishes": ["mv.fault_levels"]
+}
